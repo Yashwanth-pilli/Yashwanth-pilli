@@ -236,9 +236,9 @@ _no description yet_
 <h2 align="center">📡 &nbsp;RECENT ACTIVITY</h2>
 
 <!-- AUTO-ACTIVITY:START -->
-- ⭐ starred `liquidslr/leetcode-company-wise-problems` &nbsp;·&nbsp; _17h ago_
+- ⭐ starred `liquidslr/leetcode-company-wise-problems` &nbsp;·&nbsp; _1d ago_
 
-<sub>⟳ auto-refreshed 22 Dec 2026, 22:52 UTC</sub>
+<sub>⟳ auto-refreshed 23 Dec 2026, 13:27 UTC</sub>
 <!-- AUTO-ACTIVITY:END -->
 
 <br/>
@@ -249,7 +249,7 @@ _no description yet_
 <!-- AUTO-STATS:START -->
 <div align="center">
 
-![Public%20Repos](https://img.shields.io/badge/Public%20Repos-9-8b7bff?style=for-the-badge&labelColor=0d1117) ![Total%20Stars](https://img.shields.io/badge/Total%20Stars-%E2%98%85%2037-00e676?style=for-the-badge&labelColor=0d1117)
+![Public%20Repos](https://img.shields.io/badge/Public%20Repos-9-8b7bff?style=for-the-badge&labelColor=0d1117) ![Total%20Stars](https://img.shields.io/badge/Total%20Stars-%E2%98%85%2038-00e676?style=for-the-badge&labelColor=0d1117)
 
 **Top languages across my repos**
 
